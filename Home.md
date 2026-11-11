@@ -20,5 +20,6 @@ This project is a fully functional software-based transceiver for QO-100, operat
 - [Run the Software](https://github.com/dj0abr/QO100_TRX2/wiki/Run-the-Software)
 - [Audio from another device on your home network](https://github.com/dj0abr/QO100_TRX2/wiki/Audio-on-your-home-network)
 - [Configuration](https://github.com/dj0abr/QO100_TRX2/wiki/Configuration)
+- [PTT](https://github.com/dj0abr/QO100_TRX2/wiki/PTT)
 - [Operation](https://github.com/dj0abr/QO100_TRX2/wiki/Operation)
 - [Five Receivers](https://github.com/dj0abr/QO100_TRX2/wiki/Five-Receivers)
