@@ -3,11 +3,13 @@
 ## PTT
 
 Die **PTT-Taste im WebGUI** ist eine Software-PTT für den Sprechfunk (TX1).
-Sie gibt das Sendesignal im Pluto frei. Die externe Sendehardware hat eine
-eigene PTT und muss von Hand auf Senden geschaltet werden. Stelle dazu zum
-Beispiel den Upconverter mit PA auf Senden. Für den Sprechfunk kann die
-Hardware in Sendestellung bleiben. Ohne aktive Software-PTT gibt TX1
-kein Sendesignal aus.
+Sie gibt das Sendesignal im Pluto frei.
+
+Die Sendeendstufe (meist Upconverter+PA) hat eine PTT Leitung.
+Diese wird derzeit nicht von der Software geschaltet. Daher muss sie manuell
+gezogen werden, indem man die PTT Leitung mit Masse (GND) verbindet. Diese
+Verbindung kann dauerhaft bestehen bleiben, da der Pluto nur dann ein
+Sendesignal ausgibt wenn die Software-PTT gedrückt ist.
 
 **Digitalbetrieb (TX2)** läuft unabhängig von der PTT-Taste im WebGUI.
 TX2 kann senden, sobald ein Digitalprogramm Audio an `toQO100` ausgibt.
