@@ -1,15 +1,24 @@
-QO100_TRX2 ist ein Software-Transceiver für den QO-100-Schmalbandtransponder. Ein ADALM-Pluto liefert die I/Q-Daten an einen Linux-Rechner. Bedient wird die Station im Webbrowser.
+English · [Deutsch](https://github.com/dj0abr/QO100_TRX2/wiki/Deutsch)
 
-## Inhaltsverzeichnis
+# QO100_TRX2
 
-| Seite | Inhalt |
-| --- | --- |
-| [Schnellstart](https://github.com/dj0abr/QO100_TRX2/wiki/Schnellstart) | Hardware, Installation, Build und erster Start |
-| [Einrichtung](https://github.com/dj0abr/QO100_TRX2/wiki/Einrichtung) | Pluto per USB oder Ethernet, LNB-Referenz, Frequenzkorrektur und Browser-Audio |
-| [WebGUI und Sprechfunk](https://github.com/dj0abr/QO100_TRX2/wiki/WebGUI) | Wasserfälle, Abstimmung, RX1/TX1, Audiofilter und PTT |
-| [Digitalbetrieb mit RX2/TX2](https://github.com/dj0abr/QO100_TRX2/wiki/Digitalbetrieb) | WSJT-X, fldigi, virtuelle Audiogeräte und Pegel |
-| [Monitoring mit RX3–RX5](https://github.com/dj0abr/QO100_TRX2/wiki/Monitoring) | FT8, PSK-Bake, Multimedia-Bake, DX-Cluster, CW-Skimmer und Bulletins |
-| [Fehlerdiagnose](https://github.com/dj0abr/QO100_TRX2/wiki/Fehlerdiagnose) | Startprobleme, Pluto-Verbindung, Audio, Decoder und CPU-Last |
-| [Entwicklung](https://github.com/dj0abr/QO100_TRX2/wiki/Entwicklung) | Architektur, Schnittstellen, DSP, Build und Tests |
+## Overview
 
-[Quellcode](https://github.com/dj0abr/QO100_TRX2) · [Deutsche README](https://github.com/dj0abr/QO100_TRX2/blob/main/README.de.md) · [English README](https://github.com/dj0abr/QO100_TRX2/blob/main/README.md)
+QO-100 software transceiver using an ADALM-Pluto and an SBC (Raspberry Pi, Odroid, …).
+Also works on Debian-based Linux desktop PCs.
+This project is a fully functional software-based transceiver for QO-100, operated from a web browser.
+
+![QO100_TRX2 WebGUI](https://raw.githubusercontent.com/wiki/dj0abr/QO100_TRX2/images/WebGUI.png)
+
+## Contents
+
+- [Overview](https://github.com/dj0abr/QO100_TRX2/wiki/Home)
+- [System Overview](https://github.com/dj0abr/QO100_TRX2/wiki/System-Overview)
+- [Hardware Requirements](https://github.com/dj0abr/QO100_TRX2/wiki/Hardware-Requirements)
+- [Installation](https://github.com/dj0abr/QO100_TRX2/wiki/Installation)
+- [Pluto over Ethernet](https://github.com/dj0abr/QO100_TRX2/wiki/Pluto-over-Ethernet)
+- [Run the Software](https://github.com/dj0abr/QO100_TRX2/wiki/Run-the-Software)
+- [Audio from another device on your home network](https://github.com/dj0abr/QO100_TRX2/wiki/Audio-on-your-home-network)
+- [Configuration](https://github.com/dj0abr/QO100_TRX2/wiki/Configuration)
+- [Operation](https://github.com/dj0abr/QO100_TRX2/wiki/Operation)
+- [Five Receivers](https://github.com/dj0abr/QO100_TRX2/wiki/Five-Receivers)
