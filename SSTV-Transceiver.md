@@ -2,7 +2,7 @@ English · [Deutsch](https://github.com/dj0abr/QO100_TRX2/wiki/DE-SSTV-Transceiv
 
 # SSTV Transceiver
 
-These instructions apply to development builds of QO100_TRX2 with integrated SSTV support. The transceiver receives on **RX2** and transmits on **TX2**. Both paths can run at the same time. Operate SSTV directly from the browser, with or without QSSTV or virtual audio devices.
+QO100_TRX2 includes an SSTV transceiver that receives on **RX2** and transmits on **TX2**. Both paths can run at the same time. Operate SSTV directly from the browser, with or without QSSTV or virtual audio devices.
 
 ## Receive and tune
 

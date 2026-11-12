@@ -2,7 +2,7 @@
 
 # SSTV-Transceiver
 
-Diese Anleitung gilt für Entwicklungsbuilds von QO100_TRX2 mit integrierter SSTV-Unterstützung. Der Transceiver empfängt über **RX2** und sendet über **TX2**. Beide Wege arbeiten gleichzeitig. Die Bedienung erfolgt direkt im Browser, auch ohne QSSTV oder virtuelle Audiogeräte.
+QO100_TRX2 enthält einen SSTV-Transceiver, der über **RX2** empfängt und über **TX2** sendet. Beide Wege arbeiten gleichzeitig. Die Bedienung erfolgt direkt im Browser, auch ohne QSSTV oder virtuelle Audiogeräte.
 
 ## Empfang und Abstimmung
 

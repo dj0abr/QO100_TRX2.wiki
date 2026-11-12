@@ -7,26 +7,8 @@ einen sicheren Browser-Kontext. Beim Aufruf über `http://<SBC-IP>:8080/`
 fehlt dieser standardmäßig, auch im eigenen WLAN. `localhost` bezeichnet
 immer das Gerät, auf dem der Browser läuft. [Sichere Kontexte](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts) · [AudioWorklet](https://www.w3.org/TR/webaudio/#dom-baseaudiocontext-audioworklet)
 
-### HTTPS für Desktop, Android, iPhone und iPad
-
-HTTPS ist die gemeinsame Lösung für Firefox, Safari, Chrome, Brave, Edge und
-andere aktuelle Browser.
-
-1. Einen HTTPS-Reverse-Proxy vor die Webbridge setzen. Er muss die Webseite
-   und den WebSocket-Endpunkt `/ws` an die Webbridge weiterleiten.
-   [Beispiel mit OPNsense](https://github.com/dj0abr/QO100_TRX2/blob/main/docs/webbridge.md#opnsense-und-webseite)
-2. Die HTTPS-Adresse im Browser öffnen. Das Zertifikat muss zur aufgerufenen
-   Adresse passen und vom Gerät als vertrauenswürdig erkannt werden. Bei einer
-   eigenen Zertifizierungsstelle (CA) muss das Gerät dieser CA vertrauen. Auf
-   iPhone und iPad muss bei einem manuell installierten CA-Zertifikat zusätzlich
-   das volle Vertrauen für TLS aktiviert werden. [Apple-Anleitung](https://support.apple.com/de-de/102390)
-3. Im WebGUI **Audio starten** bzw. **Audio / Mikrofon** antippen oder anklicken.
-   Für den Mikrofonbetrieb den Zugriff in der Browserabfrage erlauben. Auf
-   Mobilgeräten bei Bedarf auch die Mikrofonberechtigung der Browser-App prüfen.
-
-Für **Safari auf dem Mac** sowie **Safari, Chrome, Brave, Firefox und Edge
-auf iPhone und iPad** die HTTPS-Adresse verwenden. Die folgenden Desktop- und
-Android-Schritte gelten für die jeweils genannten Plattformen. [WebKit zum Mikrofonzugriff](https://bugs.webkit.org/show_bug.cgi?id=252303)
+Nach dem Öffnen des WebGUI **Audio starten** oder **Audio / Mikrofon** wählen.
+Für Mikrofonbetrieb den Zugriff erlauben.
 
 ### HTTP-Ausnahme in Chrome, Brave und Edge
 
@@ -46,9 +28,8 @@ sicheren Kontext behandeln. Die Verbindung bleibt unverschlüsselt.
    Protokoll und Port eintragen, z. B. `http://192.168.10.152:8080`. Die
    Beispiel-IP durch die IP des eigenen SBC ersetzen.
 3. **Enabled** wählen, den Browser mit **Relaunch** neu starten und das WebGUI
-   unter der eingetragenen Adresse öffnen. Danach Audio wie oben starten.
+   unter der eingetragenen Adresse öffnen.
 
-Falls das Flag fehlt, die HTTPS-Adresse verwenden.
 [Chromium-Dokumentation](https://www.chromium.org/Home/chromium-security/deprecating-powerful-features-on-insecure-origins/) · [Brave-Dokumentation](https://github.com/brave/brave-browser/wiki/Brave-Wallet-developer-information) · [Edge-Dokumentation](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/OverrideSecurityRestrictionsOnInsecureOrigin)
 
 ### HTTP-Ausnahme in Firefox am Desktop
@@ -61,5 +42,7 @@ Falls das Flag fehlt, die HTTPS-Adresse verwenden.
    die Hosts durch Kommas trennen. [Firefox-Quellcode](https://searchfox.org/firefox-main/source/dom/security/nsMixedContentBlocker.cpp#1213)
 3. Die Seite unter `http://<SBC-IP>:8080/` neu laden und Audio starten.
 
-Für **Firefox für Android** die HTTPS-Adresse verwenden. Mozilla verweist für
-`about:config` auf Firefox Nightly. [Mozilla-Support](https://support.mozilla.org/en-US/kb/get-familiar-firefox-android)
+Für **Safari**, andere **Browser auf iPhone und iPad** und die
+**Standardversion von Firefox für Android** ist HTTPS im Heimnetz die
+Alternative. Der Zugang kann vollständig auf das Heimnetz beschränkt bleiben.
+[WebKit zum Mikrofonzugriff](https://bugs.webkit.org/show_bug.cgi?id=252303) · [Mozilla zu Firefox für Android](https://support.mozilla.org/en-US/kb/get-familiar-firefox-android)

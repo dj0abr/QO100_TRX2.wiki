@@ -3,7 +3,7 @@ English · [Deutsch](https://github.com/dj0abr/QO100_TRX2/wiki/DE-F%C3%BCnf-Empf
 ## Five Receivers
 
 - **RX1:** normal QO-100 voice operation, with adjustable audio filter and noise reduction.
-- **RX2/TX2:** independent digital pair for FLdigi/WSJT-X, with virtual audio devices and additional RX2 monitoring in the browser. [Setup and levels](https://github.com/dj0abr/QO100_TRX2/blob/main/docs/digital-audio.md).
+- **RX2/TX2:** independent digital pair for FLdigi/WSJT-X, with virtual audio devices and additional RX2 monitoring in the browser. [Setup and levels](https://github.com/dj0abr/QO100_TRX2/blob/main/docs/digital-audio.md). [SSTV transceiver in the WebGUI](https://github.com/dj0abr/QO100_TRX2/wiki/SSTV-Transceiver).
 - **RX3:** FT8 monitor.
 - **RX4:** PSK beacon monitor.
 - **RX5:** multimedia beacon monitor with automatic frequency correction (AFC), DX cluster, CW skimmer and bulletins. Default: **10489993000 Hz**. [Details (German)](https://github.com/dj0abr/QO100_TRX2/blob/main/docs/mm-beacon.md).
@@ -17,7 +17,7 @@ English · [Deutsch](https://github.com/dj0abr/QO100_TRX2/wiki/DE-F%C3%BCnf-Empf
 
 The names describe the digital program's perspective: `fromQO100` supplies received audio from RX2, while `toQO100` sends audio to TX2. WSJT-X also lists internal endpoints such as `fromQO100_internal.monitor` and `toQO100.monitor`. Use the devices listed above for RX2/TX2 operation. After updating, restart the stack and replace the previous device selections in the digital program.
 
-Set all three monitoring frequencies in whole Hz under **Setup → Monitoring receivers** and save. Seven radio buttons at the top of the zoom tile select **RX1/RX2 zoom**, **FT8 monitor**, **PSK monitor**, **DX-Cluster**, **CW-Skimmer**, **QO100-Bulletin** or **RX5 diagnostics**. The selected view fills the entire area below the buttons. The zoom choice follows the selected receiver RX1/RX2; an open monitor view stays selected when switching receivers. All sources continue receiving in the background and have separate buffers. The view and reading positions are saved in this browser. `./start_all.sh` starts all three decoders. MM texts and bulletin versions persist across restarts in `data/mm-beacon/`; the browser shows the latest 200 DX/CW messages and the last complete bulletin.
+Set all three monitoring frequencies in whole Hz under **Setup → Monitoring receivers** and save. Eight radio buttons at the top of the zoom tile select **RX1/RX2 zoom**, **FT8 monitor**, **PSK monitor**, **DX-Cluster**, **CW-Skimmer**, **QO100-Bulletin**, **RX5 diagnostics** or **SSTV**. The selected view fills the entire area below the buttons. The zoom choice follows the selected receiver RX1/RX2; an open monitor view stays selected when switching receivers. All sources continue receiving in the background and have separate buffers. The view and reading positions are saved in this browser. `./start_all.sh` starts all three decoders. MM texts and bulletin versions persist across restarts in `data/mm-beacon/`; the browser shows the latest 200 DX/CW messages and the last complete bulletin.
 
 ![FT8 decoded messages](https://raw.githubusercontent.com/wiki/dj0abr/QO100_TRX2/images/decoderoutput.png)
 
