@@ -24,3 +24,4 @@ Das Projekt ist ein voll funktionsfähiger Software-Transceiver für QO-100, der
 - [Bedienung](https://github.com/dj0abr/QO100_TRX2/wiki/DE-Bedienung)
 - [Fünf Empfänger](https://github.com/dj0abr/QO100_TRX2/wiki/DE-F%C3%BCnf-Empf%C3%A4nger)
 - [SSTV-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-SSTV-Transceiver)
+- [RTTY-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-RTTY-Transceiver)
