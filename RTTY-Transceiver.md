@@ -24,10 +24,13 @@ Transmitting requires operator access. SSTV, RTTY, and external audio through `t
 
 Click **EDIT** to enter both callsigns and up to five text presets. The browser saves the entries and the selected number.
 
-| Placeholder | Inserted when sending |
+| Placeholder | Action |
 |---|---|
 | `%` | Your callsign |
 | `$` | The other station's callsign |
 | `&` | Line break |
+| `§` | Ends the transmission after the queued text |
 
-The preset `$ DE %&TNX FER QSO 73` sends the greeting on the first line and `TNX FER QSO 73` on the second. Select preset **1–5** and click **SEND**. During a transmission opened with **Start**, **SEND** appends the text to the queue. When TX2 is free, **SEND** starts a single transmission that ends after the text. **Stop** can also abort this transmission.
+The preset `$ DE %&TNX FER QSO 73§` sends the greeting on the first line and `TNX FER QSO 73` on the second, then ends the transmission. Select preset **1–5** and click **SEND**. During a transmission opened with **Start**, **SEND** appends the text to the queue. When TX2 is free, **SEND** starts a single transmission that ends after the text. **Stop** can also abort this transmission.
+
+You can also type `§` directly in the TX text field during a transmission. TX2 sends the queued text and the text before `§`. It discards any text after the marker.

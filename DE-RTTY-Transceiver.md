@@ -24,10 +24,13 @@ Senden erfordert Bedienerrechte. SSTV, RTTY und der externe Audioweg `toQO100` n
 
 Mit **EDIT** beide Rufzeichen und bis zu fünf Textvorlagen eingeben. Der Browser speichert die Eingaben und die ausgewählte Nummer.
 
-| Platzhalter | Beim Senden eingefügt |
+| Platzhalter | Funktion |
 |---|---|
 | `%` | Eigenes Rufzeichen |
 | `$` | Rufzeichen der Gegenstation |
 | `&` | Zeilenumbruch |
+| `§` | Beendet die Aussendung nach dem gepufferten Text |
 
-Die Vorlage `$ DE %&TNX FER QSO 73` sendet die Anrede in der ersten Zeile und `TNX FER QSO 73` in der zweiten. Mit der Auswahlliste **1–5** eine Vorlage wählen und **SEND** drücken. Bei einer mit **Start** geöffneten Sendung reiht **SEND** den Text hinter den bereits gepufferten Zeichen ein. Bei freiem TX2 startet **SEND** eine einzelne Sendung, die nach dem Text endet. **Stop** kann auch diese Sendung abbrechen.
+Die Vorlage `$ DE %&TNX FER QSO 73§` sendet die Anrede in der ersten Zeile und `TNX FER QSO 73` in der zweiten. Danach endet die Aussendung. Mit der Auswahlliste **1–5** eine Vorlage wählen und **SEND** drücken. Bei einer mit **Start** geöffneten Sendung reiht **SEND** den Text hinter den bereits gepufferten Zeichen ein. Bei freiem TX2 startet **SEND** eine einzelne Sendung, die nach dem Text endet. **Stop** kann auch diese Sendung abbrechen.
+
+`§` funktioniert auch bei der laufenden Eingabe im TX-Textfeld. Der Text vor `§` wird zusammen mit den bereits gepufferten Zeichen gesendet. Alles hinter `§` entfällt.
