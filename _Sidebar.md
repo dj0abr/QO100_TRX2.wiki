@@ -13,6 +13,7 @@
 - [Five Receivers](https://github.com/dj0abr/QO100_TRX2/wiki/Five-Receivers)
 - [SSTV Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/SSTV-Transceiver)
 - [RTTY Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/RTTY-Transceiver)
+- [FT4/8 Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/FT4-FT8-Transceiver)
 
 **Deutsch**
 
@@ -29,3 +30,4 @@
 - [Fünf Empfänger](https://github.com/dj0abr/QO100_TRX2/wiki/DE-F%C3%BCnf-Empf%C3%A4nger)
 - [SSTV-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-SSTV-Transceiver)
 - [RTTY-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-RTTY-Transceiver)
+- [FT4/8-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-FT4-FT8-Transceiver)

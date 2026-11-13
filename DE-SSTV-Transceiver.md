@@ -6,7 +6,7 @@ QO100_TRX2 enthält einen SSTV-Transceiver, der über **RX2** empfängt und übe
 
 ## Empfang und Abstimmung
 
-1. In der Auswahl oberhalb des Zoom-Wasserfalls **SSTV** anklicken. Links steht die TX-Vorschau, rechts erscheint das empfangene Bild Zeile für Zeile. Der kleine Wasserfall darunter zeigt das RX2-Audio. Er und der Bilddecoder arbeiten auch bei ausgeschaltetem Browser-Audio.
+1. In der Auswahl oberhalb des Zoom-Wasserfalls **DigiModes → SSTV** auswählen. Links steht die TX-Vorschau, rechts erscheint das empfangene Bild Zeile für Zeile. Der kleine Wasserfall darunter zeigt das RX2-Audio. Er und der Bilddecoder arbeiten auch bei ausgeschaltetem Browser-Audio.
 2. Den **Modus** auf **Auto** stellen, um **Martin M1** und **Scottie 1** automatisch zu erkennen. Ein fest gewählter Modus beschränkt den Empfang auf dieses Format. Beim Einstieg in eine laufende Sendung kann der Decoder anhand des Zeilentakts ein Teilbild empfangen.
 3. RX2 wie gewohnt grob abstimmen. Zur Feinabstimmung das **Mausrad über dem kleinen SSTV-Wasserfall** verwenden. Bei fokussiertem Wasserfall funktionieren auch **↑** und **↓**. Jeder Schritt ändert ausschließlich RX2 um **10 Hz**. Das laufende Bild bleibt bei kleinen Korrekturen erhalten.
 

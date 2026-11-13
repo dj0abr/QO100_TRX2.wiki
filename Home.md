@@ -25,3 +25,4 @@ This project is a fully functional software-based transceiver for QO-100, operat
 - [Five Receivers](https://github.com/dj0abr/QO100_TRX2/wiki/Five-Receivers)
 - [SSTV Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/SSTV-Transceiver)
 - [RTTY Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/RTTY-Transceiver)
+- [FT4/8 Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/FT4-FT8-Transceiver)

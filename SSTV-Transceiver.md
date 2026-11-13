@@ -6,7 +6,7 @@ QO100_TRX2 includes an SSTV transceiver that receives on **RX2** and transmits o
 
 ## Receive and tune
 
-1. Select **SSTV** above the zoom waterfall. The TX preview is on the left. The received image builds line by line on the right, with a small RX2 audio waterfall underneath. The decoder and waterfall work even when browser audio is off.
+1. Select **DigiModes → SSTV** above the zoom waterfall. The TX preview is on the left. The received image builds line by line on the right, with a small RX2 audio waterfall underneath. The decoder and waterfall work even when browser audio is off.
 2. Set **Mode** to **Auto** to detect **Martin M1** and **Scottie 1** automatically. Selecting a specific mode limits reception to that format. If you tune in partway through a transmission, the decoder can use line timing to receive a partial image.
 3. Tune RX2 as usual. For fine tuning, use the **mouse wheel over the small SSTV waterfall** or focus the waterfall and press **↑** or **↓**. Each step changes only RX2 by **10 Hz**. Small corrections preserve the image in progress.
 

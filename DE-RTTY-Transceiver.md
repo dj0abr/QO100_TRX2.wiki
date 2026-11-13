@@ -6,7 +6,7 @@ Die WebGUI empfängt RTTY über **RX2** und sendet über **TX2**. Das Profil ist
 
 ## Empfang und Feinabstimmung
 
-1. Oberhalb der Zoom-Kachel **RTTY** auswählen. Empfangene Zeichen erscheinen im **RX-Textfeld**. Der Decoder und der Wasserfall arbeiten auch bei ausgeschalteter Browser-Audiowiedergabe.
+1. Oberhalb der Zoom-Kachel **DigiModes → RTTY** auswählen. Empfangene Zeichen erscheinen im **RX-Textfeld**. Der Decoder und der Wasserfall arbeiten auch bei ausgeschalteter Browser-Audiowiedergabe.
 2. RX2 auf das Signal abstimmen. Der kleine Wasserfall rechts unter dem TX-Feld zeigt einen **800-Hz-Ausschnitt** des RX2-Zooms mit Linien für **Mark (1.000 Hz)** und **Space (830 Hz)**.
 3. Das **Mausrad über dem kleinen Wasserfall** stimmt ausschließlich RX2 um **10 Hz pro Schritt** ab. Bei fokussiertem Wasserfall funktionieren auch **↑** und **↓**. Beide Tonspuren mit den Linien zur Deckung bringen. **Reverse** vertauscht Mark und Space im Empfang.
 
