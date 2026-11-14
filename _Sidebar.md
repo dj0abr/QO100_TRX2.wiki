@@ -14,6 +14,7 @@
 - [SSTV Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/SSTV-Transceiver)
 - [RTTY Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/RTTY-Transceiver)
 - [FT4/8 Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/FT4-FT8-Transceiver)
+- [Waterfall-Text](https://github.com/dj0abr/QO100_TRX2/wiki/Waterfall-Text)
 
 **Deutsch**
 
@@ -31,3 +32,4 @@
 - [SSTV-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-SSTV-Transceiver)
 - [RTTY-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-RTTY-Transceiver)
 - [FT4/8-Transceiver](https://github.com/dj0abr/QO100_TRX2/wiki/DE-FT4-FT8-Transceiver)
+- [Waterfall-Text](https://github.com/dj0abr/QO100_TRX2/wiki/DE-Waterfall-Text)

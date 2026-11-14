@@ -39,10 +39,10 @@ Bei ausgeschaltetem **Auto-QSO** bereitet ein Klick die Antwort zum manuellen Se
 
 Die Webbridge protokolliert abgeschlossene QSOs mit ausgetauschten Rapporten in `data/ft4-ft8.adi` auf ihrem Rechner. Die Datei enthält Rufzeichen, UTC-Zeiten, Rapporte, bekannte Locatorangaben und die QO-100-Frequenzen. Sie lässt sich direkt in ein ADIF-fähiges Logbuch importieren. Der Pfad ist in `config/webbridge.conf` unter `ft_log_path` einstellbar.
 
-Ein CQ-Ruf erscheint in der oberen Liste rot, wenn in den letzten 24 Stunden kein QSO mit diesem Rufzeichen im Logbuch steht. FT4 und FT8 zählen dabei gemeinsam. Sobald ein QSO gespeichert ist, verschwindet die rote Markierung für die Gegenstation.
+Ein CQ-Ruf erscheint in der oberen Liste rot, wenn in den letzten 72 Stunden kein QSO mit diesem Rufzeichen im Logbuch steht. FT4 und FT8 zählen dabei gemeinsam. Sobald ein QSO gespeichert ist, verschwindet die rote Markierung für die Gegenstation.
 
 ## Die Ansicht wechseln
 
-Beim Wechsel zu **Zoom**, **Monitor** oder **Multimedia-Bake** bleibt FT4/8 ausgewählt und arbeitet im Hintergrund weiter. **Anzeigen** öffnet die FT4/8-Kachel wieder und scrollt beide Empfangslisten zur jeweils neuesten Nachricht. **Aus** beendet den DigiMode einschließlich der Automatik und einer laufenden oder geplanten Sendung. Ein Wechsel zu **SSTV** oder **RTTY** beendet die FT4/8-Automatik und bricht eine laufende oder geplante Sendung sofort ab.
+Beim Wechsel zu **RX1-/RX2-Zoom** oder **Monitor** bleibt FT4/8 ausgewählt und arbeitet im Hintergrund weiter. **DigiModes** öffnet die FT4/8-Kachel wieder und scrollt beide Empfangslisten zur neuesten Nachricht. **DigiModes → Aus** sowie ein Wechsel zu **SSTV**, **RTTY** oder **Waterfall-Text** beenden die Automatik und brechen eine laufende oder geplante Sendung ab.
 
 [Technische Details zu Decoder, Konfiguration und UTC-Timing](https://github.com/dj0abr/QO100_TRX2/blob/main/docs/ft8-decoder.md)

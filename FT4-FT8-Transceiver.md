@@ -39,10 +39,14 @@ With **Auto QSO** off, clicking a line prepares a reply for manual transmission.
 
 The web bridge records completed QSOs with exchanged reports in `data/ft4-ft8.adi` on its host. The file contains callsigns, UTC times, reports, known locators, and the QO-100 frequencies. You can import it directly into a logbook that supports ADIF. Set `ft_log_path` in `config/webbridge.conf` to change the path.
 
-A CQ line appears red in the upper list if the callsign has no QSO in the logbook in the past 24 hours. Both FT4 and FT8 count. The red highlight clears for that station once a QSO is saved.
+A CQ line appears red in the upper list if the callsign has no QSO in the logbook in the past 72 hours. Both FT4 and FT8 count. The red highlight clears for that station once a QSO is saved.
 
 ## Switching views
 
-When you switch to **Zoom**, **Monitor**, or **Multimedia beacon**, FT4/8 stays selected and continues running in the background. **Show digital mode** reopens its tile and scrolls both receive lists to their newest messages. Select **Off** to stop the digital mode, including the automatic exchange and any active or scheduled transmission. Switching to **SSTV** or **RTTY** ends the FT4/8 exchange and immediately cancels any active or scheduled transmission.
+FT4/8 stays selected and runs in the background while you view
+**RX1/RX2 zoom** or **Monitor**. Select **DigiModes** to reopen the FT4/8
+tile and scroll both receive lists to their latest messages. Selecting
+**DigiModes → Off**, **SSTV**, **RTTY**, or **Waterfall-Text** stops
+automation and cancels any active or scheduled transmission.
 
 [Decoder, configuration, and UTC timing details (German)](https://github.com/dj0abr/QO100_TRX2/blob/main/docs/ft8-decoder.md)
