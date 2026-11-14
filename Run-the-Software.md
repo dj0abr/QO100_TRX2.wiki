@@ -36,3 +36,26 @@ You can also open the GUI manually in your browser:
 **Microphone access and audio playback require a secure browser context:** HTTPS,
 `localhost`, or the [browser exception for home networks](https://github.com/dj0abr/QO100_TRX2/wiki/Audio-on-your-home-network).
 Leave the terminal open. **Ctrl+C** stops all programs.
+
+### Start at boot with systemd
+
+On the backend computer, build the project and stop any manually started
+QO100 stack. Then run this from the project folder as your normal user:
+
+```sh
+./install_service.sh
+```
+
+The script uses your Linux username and project path automatically. It
+installs the systemd service, enables it at boot, and starts it immediately.
+The backend, Web bridge, and configured decoders run without a local login.
+Open the WebGUI on another computer as described above. The built-in digital
+modes are available. The service disables the virtual audio adapter used by
+external programs such as WSJT-X and fldigi.
+
+The username follows the `@` in the service name. For user `kurt`:
+
+```sh
+systemctl status qo100-trx2@kurt.service
+journalctl -u qo100-trx2@kurt.service -b
+```

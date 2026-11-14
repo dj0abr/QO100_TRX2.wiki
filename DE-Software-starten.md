@@ -37,3 +37,28 @@ Die Bedienoberfläche lässt sich auch manuell im Browser öffnen:
 **Mikrofon und Audiowiedergabe benötigen einen sicheren Browser-Kontext:** HTTPS,
 `localhost` oder die [Browser-Ausnahme für das Heimnetz](https://github.com/dj0abr/QO100_TRX2/wiki/DE-Audio-im-Heimnetz).
 Das Terminal offen lassen. **Strg+C** beendet alle Programme.
+
+### Autostart mit systemd
+
+Auf dem Rechner mit dem Backend zuerst das Projekt bauen und einen manuell
+gestarteten QO100-Verbund beenden. Danach als normaler Benutzer im
+Projektverzeichnis ausführen:
+
+```sh
+./install_service.sh
+```
+
+Das Skript übernimmt automatisch den Benutzernamen und den Projektpfad.
+Es installiert den systemd-Dienst, aktiviert den Start beim Booten und
+startet ihn sofort. Backend, Webadapter und die konfigurierten Decoder
+laufen ohne lokale Anmeldung. Die WebGUI öffnest du auf einem anderen
+Rechner wie oben beschrieben. Die eingebauten DigiModes sind verfügbar.
+Der virtuelle Audioadapter für externe Programme wie WSJT-X oder fldigi
+ist für diesen Dienst deaktiviert.
+
+Der Dienstname enthält den Benutzernamen nach dem `@`. Für `kurt`:
+
+```sh
+systemctl status qo100-trx2@kurt.service
+journalctl -u qo100-trx2@kurt.service -b
+```

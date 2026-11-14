@@ -13,11 +13,11 @@ sudo apt update
 sudo apt install -y git ca-certificates
 git clone https://github.com/dj0abr/QO100_TRX2.git
 cd QO100_TRX2
-./build_all.sh --install-deps
+./build_all.sh
 ```
 
 Das Skript installiert die benötigten Pakete und baut alle Programme. Auf einem SBC werden fehlende Bibliotheken automatisch für dessen Prozessor gebaut.
-Für spätere Builds genügt `./build_all.sh`.
+Die Paketinstallation läuft bei jedem Aufruf.
 
 Auch die ADI-Bibliotheken **libiio** und **libad9361** werden über die Debian-Pakete
 `libiio-dev` und `libad9361-dev` automatisch installiert; der mitgelieferte Pluto-Treiber
