@@ -2,6 +2,14 @@
 
 ## Software starten
 
+**Raspberry Pi 4:** Auf dem Pi im Projektverzeichnis `./start_all.sh` ausführen.
+Das Backend und der Webadapter laufen auf dem Pi. Auf einem anderen Rechner
+im Heimnetz `http://<IP-des-Pi>:8080/` oder die HTTPS-Adresse des Reverse-Proxys
+im Browser öffnen. `./start.sh` ist für leistungsfähigere Rechner gedacht, da
+es zusätzlich einen lokalen Browser öffnet.
+
+### Startbefehle
+
 Im Projektverzeichnis:
 
 ```sh

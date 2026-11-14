@@ -18,14 +18,13 @@ potential-free, normally open relay contact between the PTT line and GND.
    under **Shelly IPv4 address** (for example, `192.168.10.41`), and select
    **Save changes**. The backend controls relay 0 through the local Shelly
    `Switch.Set` interface.
-3. For external FT4 or FT8 (for example, WSJT-X), select **FT4/FT8** under
-   **External TX2 mode** and save. Select **Other modes** for other external
-   digital modes. The WebGUI detects its built-in digital modes automatically.
 
-For **TX1**, RTTY, SSTV, Waterfall Text and other digital modes, the backend
-enables the transmit signal 250 ms after the relay confirms switching. **FT4/FT8**
-uses no additional lead time. Network and relay latency still apply. The relay
-stays keyed while either TX1 or TX2 is transmitting and releases after the last
+For **TX1** and the built-in RTTY, SSTV and Waterfall Text modes, the backend
+enables the transmit signal 250 ms after relay confirmation. Built-in **FT4/FT8**
+releases the transmit signal immediately and switches the Shelly in parallel.
+A slow relay may cut off the start of the transmission. External TX2 programs
+transmit after relay confirmation without additional lead time. The relay stays
+keyed while either TX1 or TX2 is transmitting and releases after the last
 transmission ends.
 
 Clear **Shelly IPv4 address** to disable automatic hardware PTT. With this

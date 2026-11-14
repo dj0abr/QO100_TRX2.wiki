@@ -2,6 +2,14 @@ English · [Deutsch](https://github.com/dj0abr/QO100_TRX2/wiki/DE-Software-start
 
 ## Run the Software
 
+**Raspberry Pi 4:** Run `./start_all.sh` from the project folder on the Pi.
+The backend and Web bridge run on the Pi. On another computer on your home
+network, open `http://<Pi-IP>:8080/` or the HTTPS reverse-proxy address in the
+browser. Use `./start.sh` on more powerful computers, as it also opens a local
+browser.
+
+### Startup commands
+
 From the project folder:
 
 ```sh
