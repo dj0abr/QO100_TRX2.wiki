@@ -2,6 +2,17 @@ English · [Deutsch](https://github.com/dj0abr/QO100_TRX2/wiki/Deutsch)
 
 # QO100_TRX2
 
+## Operating modes
+
+**SSB voice** on RX1/TX1.
+
+Alongside SSB, you can use any one of these fully integrated digital modes on RX2/TX2. No external programs are required for these modes.
+
+- SSTV
+- RTTY
+- FT4 / FT8
+- Waterfall-Text
+
 ## Overview
 
 QO-100 software transceiver using an ADALM-Pluto and an SBC (Raspberry Pi, Odroid, …).

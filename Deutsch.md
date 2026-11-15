@@ -2,6 +2,17 @@
 
 # QO100_TRX2
 
+## Betriebsarten
+
+**SSB-Sprechfunk** über RX1/TX1.
+
+Parallel dazu kannst du auf RX2/TX2 jeweils einen dieser vollständig integrierten DigiModes nutzen. Dafür sind keine externen Zusatzprogramme nötig.
+
+- SSTV
+- RTTY
+- FT4 / FT8
+- Waterfall-Text
+
 ## Überblick
 
 QO-100 Software-Transceiver mit einem ADALM-Pluto und einem Einplatinenrechner (SBC), z. B. Raspberry Pi oder Odroid.
