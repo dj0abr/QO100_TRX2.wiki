@@ -44,24 +44,19 @@ Für den optionalen Export nach QRZ.com meldest du dich bei QRZ an und kopierst
 den API-Key des gewünschten Logbuchs. Der Logbuchinhaber braucht für den
 API-Zugriff ein aktives QRZ-Abo ab XML-Stufe. [API-Keys der QRZ-Logbücher](https://www.qrz.com/docs/logbook30/api)
 
-Lege die Datei als derselbe Linux-Benutzer an, der `start_all.sh` ausführt.
+Führe das Skript im Projektverzeichnis als derselbe Linux-Benutzer aus,
+der `start_all.sh` startet. Ersetze den Platzhalter im Aufruf durch deinen
+API-Key. [Installationsskript](https://github.com/dj0abr/QO100_TRX2/blob/main/install_qrz_api.sh)
 
 ```sh
-qrz_env="$HOME/.config/qo100-trx2/qrz.env"
-mkdir -p "$HOME/.config/qo100-trx2"
-if [ ! -e "$qrz_env" ]; then
-    (
-        umask 077
-        set -C
-        printf '%s\n' "export QO100_QRZ_API_KEY='DEIN_QRZ_LOGBOOK_API_KEY'" > "$qrz_env"
-    )
-fi
-chmod 600 "$qrz_env"
+./install_qrz_api.sh 'DEIN_QRZ_LOGBOOK_API_KEY'
 ```
 
-Öffne `~/.config/qo100-trx2/qrz.env` in einem Texteditor. Ersetze den
-Platzhalter `DEIN_QRZ_LOGBOOK_API_KEY` in der vorausgefüllten Zeile durch
-deinen API-Key und behalte die einfachen Anführungszeichen bei.
+Das Skript speichert den Schlüssel in `~/.config/qo100-trx2/qrz.env` mit
+den Dateirechten `600`. Mit einem Argument kann auch ein bereits gespeicherter
+Schlüssel ersetzt werden. Ohne Argument legt `./install_qrz_api.sh` bei Bedarf
+eine Vorlage an. Ersetze dann den Platzhalter in der Datei in einem Texteditor
+und behalte die einfachen Anführungszeichen bei.
 
 `./start_all.sh` lädt den Schlüssel beim nächsten Start automatisch. Eine
 bereits gesetzte Umgebungsvariable `QO100_QRZ_API_KEY` hat Vorrang. Bei aktivem

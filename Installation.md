@@ -44,24 +44,18 @@ To enable the optional QRZ.com upload, sign in to QRZ and copy the API key for
 your chosen logbook. The logbook owner needs an active QRZ subscription at the
 XML level or higher for API access. [QRZ Logbook API keys](https://www.qrz.com/docs/logbook30/api)
 
-Create the file as the Linux user who runs `start_all.sh`.
+Run the script from the project directory as the Linux user who runs
+`start_all.sh`. Replace the placeholder in the command with your API key.
+[Installation script](https://github.com/dj0abr/QO100_TRX2/blob/main/install_qrz_api.sh)
 
 ```sh
-qrz_env="$HOME/.config/qo100-trx2/qrz.env"
-mkdir -p "$HOME/.config/qo100-trx2"
-if [ ! -e "$qrz_env" ]; then
-    (
-        umask 077
-        set -C
-        printf '%s\n' "export QO100_QRZ_API_KEY='YOUR_QRZ_LOGBOOK_API_KEY'" > "$qrz_env"
-    )
-fi
-chmod 600 "$qrz_env"
+./install_qrz_api.sh 'YOUR_QRZ_LOGBOOK_API_KEY'
 ```
 
-Open `~/.config/qo100-trx2/qrz.env` in a text editor. Replace
-`YOUR_QRZ_LOGBOOK_API_KEY` in the prefilled line with your API key and keep
-the single quotes.
+The script stores the key in `~/.config/qo100-trx2/qrz.env` with file mode
+`600`. Passing a key also replaces a previously saved one. Running
+`./install_qrz_api.sh` without an argument creates a template if needed.
+Replace the placeholder in a text editor and keep the single quotes.
 
 `./start_all.sh` loads the key automatically the next time it starts. An
 existing `QO100_QRZ_API_KEY` environment variable takes precedence. With ADIF
