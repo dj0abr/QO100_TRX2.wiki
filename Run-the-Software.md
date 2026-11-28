@@ -4,9 +4,8 @@ English · [Deutsch](https://github.com/dj0abr/QO100_TRX2/wiki/DE-Software-start
 
 **Raspberry Pi 4:** Run `./start_all.sh` from the project folder on the Pi.
 The backend and Web bridge run on the Pi. On another computer on your home
-network, open `http://<Pi-IP>:8080/` or the HTTPS reverse-proxy address in the
-browser. Use `./start.sh` on more powerful computers, as it also opens a local
-browser.
+network, open `http://<Pi-IP>:8080/` in the browser. Use `./start.sh` on more
+powerful computers, as it also opens a local browser.
 
 ### Startup commands
 
@@ -31,7 +30,7 @@ to `gio open`. Leave the terminal open; **Ctrl+C** stops the backend stack.
 You can also open the GUI manually in your browser:
 
 - **On the same computer:** <http://localhost:8080/>
-- **From another computer:** `http://<SBC-IP>:8080/`, or your HTTPS reverse-proxy address.
+- **From another computer:** `http://<SBC-IP>:8080/`
 
 **Microphone access and audio playback require a secure browser context:** HTTPS,
 `localhost`, or the [browser exception for home networks](https://github.com/dj0abr/QO100_TRX2/wiki/Audio-on-your-home-network).

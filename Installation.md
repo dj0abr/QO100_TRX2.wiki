@@ -44,8 +44,7 @@ To enable the optional QRZ.com upload, sign in to QRZ and copy the API key for
 your chosen logbook. The logbook owner needs an active QRZ subscription at the
 XML level or higher for API access. [QRZ Logbook API keys](https://www.qrz.com/docs/logbook30/api)
 
-1. After starting the software, open the WebGUI as the operator. If you connect
-   through a reverse proxy, use its HTTPS address.
+1. After starting the software, open the WebGUI as the operator.
 2. Open **Setup → QRZ.com logbook**.
 3. Paste the API key and click **Save key**.
 

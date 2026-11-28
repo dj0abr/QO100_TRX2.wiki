@@ -44,8 +44,7 @@ Für den optionalen Export nach QRZ.com meldest du dich bei QRZ an und kopierst
 den API-Key des gewünschten Logbuchs. Der Logbuchinhaber braucht für den
 API-Zugriff ein aktives QRZ-Abo ab XML-Stufe. [API-Keys der QRZ-Logbücher](https://www.qrz.com/docs/logbook30/api)
 
-1. Öffne nach dem Start das WebGUI als Bediener. Wenn du über einen
-   Reverse-Proxy zugreifst, verwende dessen HTTPS-Adresse.
+1. Öffne nach dem Start das WebGUI als Bediener.
 2. Öffne **Setup → QRZ.com-Logbuch**.
 3. Füge den API-Key ein und klicke auf **Schlüssel speichern**.
 

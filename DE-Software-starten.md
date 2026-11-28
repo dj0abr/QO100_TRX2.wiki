@@ -4,9 +4,8 @@
 
 **Raspberry Pi 4:** Auf dem Pi im Projektverzeichnis `./start_all.sh` ausführen.
 Das Backend und der Webadapter laufen auf dem Pi. Auf einem anderen Rechner
-im Heimnetz `http://<IP-des-Pi>:8080/` oder die HTTPS-Adresse des Reverse-Proxys
-im Browser öffnen. `./start.sh` ist für leistungsfähigere Rechner gedacht, da
-es zusätzlich einen lokalen Browser öffnet.
+im Heimnetz `http://<IP-des-Pi>:8080/` im Browser öffnen. `./start.sh` ist für
+leistungsfähigere Rechner gedacht, da es zusätzlich einen lokalen Browser öffnet.
 
 ### Startbefehle
 
@@ -32,7 +31,7 @@ Das Terminal offen lassen; **Strg+C** beendet den Backend-Verbund.
 Die Bedienoberfläche lässt sich auch manuell im Browser öffnen:
 
 - **Auf demselben Rechner:** <http://localhost:8080/>
-- **Von einem anderen Rechner:** `http://<SBC-IP>:8080/` oder die HTTPS-Adresse des Reverse-Proxys.
+- **Von einem anderen Rechner:** `http://<SBC-IP>:8080/`
 
 **Mikrofon und Audiowiedergabe benötigen einen sicheren Browser-Kontext:** HTTPS,
 `localhost` oder die [Browser-Ausnahme für das Heimnetz](https://github.com/dj0abr/QO100_TRX2/wiki/DE-Audio-im-Heimnetz).
