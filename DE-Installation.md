@@ -44,21 +44,16 @@ Für den optionalen Export nach QRZ.com meldest du dich bei QRZ an und kopierst
 den API-Key des gewünschten Logbuchs. Der Logbuchinhaber braucht für den
 API-Zugriff ein aktives QRZ-Abo ab XML-Stufe. [API-Keys der QRZ-Logbücher](https://www.qrz.com/docs/logbook30/api)
 
-Führe das Skript im Projektverzeichnis als derselbe Linux-Benutzer aus,
-der `start_all.sh` startet. Ersetze den Platzhalter im Aufruf durch deinen
-API-Key. [Installationsskript](https://github.com/dj0abr/QO100_TRX2/blob/main/install_qrz_api.sh)
+1. Öffne nach dem Start das WebGUI als Bediener. Wenn du über einen
+   Reverse-Proxy zugreifst, verwende dessen HTTPS-Adresse.
+2. Öffne **Setup → QRZ.com-Logbuch**.
+3. Füge den API-Key ein und klicke auf **Schlüssel speichern**.
 
-```sh
-./install_qrz_api.sh 'DEIN_QRZ_LOGBOOK_API_KEY'
-```
+Die Webbridge speichert den Schlüssel dauerhaft auf dem Server. Im WebGUI
+erscheint der Status **Schlüssel hinterlegt**. Bei aktivem ADIF-Log überträgt
+QO100_TRX2 neue abgeschlossene FT4- und FT8-QSOs nach dem lokalen Speichern an
+QRZ. Mit **Schlüssel entfernen** schaltest du den Upload aus. Eine
+Schlüsseländerung greift sofort und beendet ein laufendes FT-QSO.
 
-Das Skript speichert den Schlüssel in `~/.config/qo100-trx2/qrz.env` mit
-den Dateirechten `600`. Mit einem Argument kann auch ein bereits gespeicherter
-Schlüssel ersetzt werden. Ohne Argument legt `./install_qrz_api.sh` bei Bedarf
-eine Vorlage an. Ersetze dann den Platzhalter in der Datei in einem Texteditor
-und behalte die einfachen Anführungszeichen bei.
-
-`./start_all.sh` lädt den Schlüssel beim nächsten Start automatisch. Eine
-bereits gesetzte Umgebungsvariable `QO100_QRZ_API_KEY` hat Vorrang. Bei aktivem
-ADIF-Log überträgt QO100_TRX2 neue abgeschlossene FT4- und FT8-QSOs nach dem
-lokalen Speichern an QRZ.
+Die im WebGUI gespeicherte Einstellung hat Vorrang vor vorhandenen Schlüsseln
+aus `QO100_QRZ_API_KEY` oder `~/.config/qo100-trx2/qrz.env`.

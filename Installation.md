@@ -44,20 +44,16 @@ To enable the optional QRZ.com upload, sign in to QRZ and copy the API key for
 your chosen logbook. The logbook owner needs an active QRZ subscription at the
 XML level or higher for API access. [QRZ Logbook API keys](https://www.qrz.com/docs/logbook30/api)
 
-Run the script from the project directory as the Linux user who runs
-`start_all.sh`. Replace the placeholder in the command with your API key.
-[Installation script](https://github.com/dj0abr/QO100_TRX2/blob/main/install_qrz_api.sh)
+1. After starting the software, open the WebGUI as the operator. If you connect
+   through a reverse proxy, use its HTTPS address.
+2. Open **Setup → QRZ.com logbook**.
+3. Paste the API key and click **Save key**.
 
-```sh
-./install_qrz_api.sh 'YOUR_QRZ_LOGBOOK_API_KEY'
-```
+The webbridge stores the key on the server and the WebGUI shows **Key
+configured**. With ADIF logging enabled, QO100_TRX2 saves each new completed
+FT4 or FT8 QSO locally before uploading it to QRZ. Click **Remove key** to
+turn off uploads. A key change takes effect immediately and ends any active
+FT QSO.
 
-The script stores the key in `~/.config/qo100-trx2/qrz.env` with file mode
-`600`. Passing a key also replaces a previously saved one. Running
-`./install_qrz_api.sh` without an argument creates a template if needed.
-Replace the placeholder in a text editor and keep the single quotes.
-
-`./start_all.sh` loads the key automatically the next time it starts. An
-existing `QO100_QRZ_API_KEY` environment variable takes precedence. With ADIF
-logging enabled, QO100_TRX2 saves new completed FT4 and FT8 QSOs locally before
-uploading them to QRZ.
+The setting saved in the WebGUI takes precedence over existing keys from
+`QO100_QRZ_API_KEY` or `~/.config/qo100-trx2/qrz.env`.
