@@ -37,3 +37,30 @@ unter demselben Benutzer starten, ohne `sudo`.
 
 Ohne lokale Digitalprogramme ist auch `./start_all.sh --no-digital-audio` möglich;
 RX1/TX1 im Browser und die drei Monitoringdecoder benötigen keine Soundkarte in der VM.
+
+### QRZ-Logbuch einrichten
+
+Für den optionalen Export nach QRZ.com meldest du dich bei QRZ an und kopierst
+den API-Key des gewünschten Logbuchs. Der Logbuchinhaber braucht für den
+API-Zugriff ein aktives QRZ-Abo ab XML-Stufe. [API-Keys der QRZ-Logbücher](https://www.qrz.com/docs/logbook30/api)
+
+Lege die Datei als derselbe Linux-Benutzer an, der `start_all.sh` ausführt.
+
+```sh
+mkdir -p "$HOME/.config/qo100-trx2"
+touch "$HOME/.config/qo100-trx2/qrz.env"
+chmod 600 "$HOME/.config/qo100-trx2/qrz.env"
+```
+
+Öffne `~/.config/qo100-trx2/qrz.env` in einem Texteditor und speichere diese
+Zeile. Ersetze den Platzhalter durch deinen API-Key und behalte die einfachen
+Anführungszeichen bei.
+
+```sh
+export QO100_QRZ_API_KEY='DEIN_QRZ_LOGBOOK_API_KEY'
+```
+
+`./start_all.sh` lädt den Schlüssel beim nächsten Start automatisch. Eine
+bereits gesetzte Umgebungsvariable `QO100_QRZ_API_KEY` hat Vorrang. Bei aktivem
+ADIF-Log überträgt QO100_TRX2 neue abgeschlossene FT4- und FT8-QSOs nach dem
+lokalen Speichern an QRZ.
