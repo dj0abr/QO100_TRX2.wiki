@@ -47,17 +47,21 @@ XML level or higher for API access. [QRZ Logbook API keys](https://www.qrz.com/d
 Create the file as the Linux user who runs `start_all.sh`.
 
 ```sh
+qrz_env="$HOME/.config/qo100-trx2/qrz.env"
 mkdir -p "$HOME/.config/qo100-trx2"
-touch "$HOME/.config/qo100-trx2/qrz.env"
-chmod 600 "$HOME/.config/qo100-trx2/qrz.env"
+if [ ! -e "$qrz_env" ]; then
+    (
+        umask 077
+        set -C
+        printf '%s\n' "export QO100_QRZ_API_KEY='YOUR_QRZ_LOGBOOK_API_KEY'" > "$qrz_env"
+    )
+fi
+chmod 600 "$qrz_env"
 ```
 
-Open `~/.config/qo100-trx2/qrz.env` in a text editor and save this line. Replace
-the placeholder with your API key and keep the single quotes.
-
-```sh
-export QO100_QRZ_API_KEY='YOUR_QRZ_LOGBOOK_API_KEY'
-```
+Open `~/.config/qo100-trx2/qrz.env` in a text editor. Replace
+`YOUR_QRZ_LOGBOOK_API_KEY` in the prefilled line with your API key and keep
+the single quotes.
 
 `./start_all.sh` loads the key automatically the next time it starts. An
 existing `QO100_QRZ_API_KEY` environment variable takes precedence. With ADIF
